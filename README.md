@@ -1,7 +1,7 @@
 <div align="center">
 
 # *Vinicius*
-***Software Development and Cybersecurity***
+***Cybersecurity, Infrastructure & Data | Systems Analysis and Development Student***
 
 ---
 
@@ -15,14 +15,12 @@
 </div>
 
 ### 🛡️ *Sobre mim | About me*
-***Estudante de Análise e Desenvolvimento de Sistemas na Universidade Presbiteriana Mackenzie***.<br>
-*Atualmente no 3º semestre de Análise e Desenvolvimento de Sistemas, com foco em Estrutura de Dados, Comunicação de Dados, Programação de Sistemas II, Banco de Dados, Desenvolvimento de Sistemas II e Princípios de Empreendedorismo.*
+***Estudante de Análise e Desenvolvimento de Sistemas pela **Universidade Presbiteriana Mackenzie**, com foco estratégico em **Segurança da Informação, Infraestrutura e Dados**. Orientado por boas práticas de governança e mentalidade defensiva, dedico-me ao hardening de sistemas, análise de vulnerabilidades e automação voltada à proteção de ambientes corporativos.*
 
-***Student of Systems Analysis and Development at Mackenzie Presbyterian University***.<br>
-*Currently in the third semester of Systems Analysis and Development, focusing on Data Structures, Data Communication, Systems Programming II, Databases, Systems Development II, and Entrepreneurship Principles.*
+***Systems Analysis and Development student at **Mackenzie Presbyterian University**, with a strategic focus on **Information Security, Infrastructure, and Data**. Driven by governance best practices and a defensive mindset, I focus on system hardening, vulnerability analysis, and automation aimed at protecting corporate environments.*
 ### 🛠️ *Expertise Técnica | Tech Stack*
 ```sql
--- Principais tecnologias e ferramentas | Main technologies
-> Languages: Python, Java, JavaScript, HTML5
-> Database:  MySQL
-> Tools: VS Code, IntelliJ, GIT
+-- Domínios e Ferramentas | Domains & Tools
+> Security & Defense : Endpoint Protection, VPN, Hardening, Access Control, Vulnerability Analysis
+> Infrastructure     : TCP/IP Networking, Data Communication, Windows, MAC
+> Languages          : JavaScript, Java, Python, GIT
